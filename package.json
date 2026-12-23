@@ -1,0 +1,13 @@
+{
+  "name": "cs-helper-extension",
+  "version": "3.3.0",
+  "description": "Chrome extension (Manifest V3) that speeds up helpdesk ticket creation for contact-center agents",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Mohamed Hagag"
+}

@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "CS Helper Extension",
+  "version": "3.3.0",
+  "description": "Speeds up helpdesk ticket creation for contact-center agents: reads order data from the page, pre-fills the ticket form and exports the order as PDF.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://orders.yourcompany.example.com/*",
+    "https://helpdesk.yourcompany.example.com/*"
+  ],
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://orders.yourcompany.example.com/*",
+        "https://helpdesk.yourcompany.example.com/*"
+      ],
+      "js": [
+        "html2pdf.bundle.min.js",
+        "lib/helpers.js",
+        "lib/store-rules.js",
+        "content.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["html2pdf.bundle.min.js"],
+      "matches": [
+        "https://orders.yourcompany.example.com/*",
+        "https://helpdesk.yourcompany.example.com/*"
+      ]
+    }
+  ]
+}
