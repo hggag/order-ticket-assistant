@@ -1,6 +1,6 @@
 # order-ticket-assistant
 
-[![tests](https://github.com/hggag/cs-helper-extension/actions/workflows/test.yml/badge.svg)](https://github.com/hggag/cs-helper-extension/actions/workflows/test.yml)
+[![tests](https://github.com/hggag/order-ticket-assistant/actions/workflows/test.yml/badge.svg)](https://github.com/hggag/order-ticket-assistant/actions/workflows/test.yml)
 ![Manifest V3](https://img.shields.io/badge/Chrome_Extension-Manifest_V3-4285F4?logo=googlechrome&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)
 
